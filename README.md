@@ -21,6 +21,7 @@
 - [Workflows](#workflows)
 - [Workflow Development](#workflow-development)
 - [Migration Tools](#migration-tools)
+- [Companion Tools](#companion-tools)
 
 ## Plugins
 - [EvenBetter](https://github.com/bebiksior/EvenBetter) - Make the Caido experience even better.
@@ -51,3 +52,6 @@
 ## Migration Tools
 - [Burp2Caido](https://github.com/projectmonke/burp2caido) - A tool to migrate Burpsuite HTTP history to Caido
 - [ScopeLoaderPy](https://github.com/1ikeadragon/ScopeLoaderPy) - Convert CSV with scope into Caido compliant JSON. 
+
+## Companion Tools
+- [ScopeLace](https://github.com/scopelace/scopelace) - Local-first workbench for reviewing Caido captures and turning recorded API evidence into reports.
